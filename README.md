@@ -5,3 +5,5 @@
 האתר הוא קובץ HTML אחד (`index.html`) עם מניפסט (`manifest.webmanifest`) ו-Service Worker (`sw.js`), כך שאפשר להתקין אותו למסך הבית ולשחק גם בלי אינטרנט.
 
 שמות הקבוצות אמיתיים; כל השחקנים בדויים, וכל דמיון לאנשים אמיתיים מקרי.
+
+🌐 https://nadavgamliel1-alt.github.io/career90/
